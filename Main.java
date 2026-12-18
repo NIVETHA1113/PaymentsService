@@ -6,5 +6,7 @@ public class Main {
 
         RefundService refund = new RefundService();
         refund.processRefund(1000);
+        refund.processRefund(-500);
+        refund.processRefund(0);
     }
 }
