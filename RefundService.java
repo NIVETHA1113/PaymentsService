@@ -8,4 +8,7 @@ public class RefundService {
             System.out.println("Refund transaction completed! " + amount);
         }
     }
+    public void generateRefundReceipt() {
+    System.out.println("Refund receipt generated successfully");
+}
 }
