@@ -5,7 +5,7 @@ public class RefundService {
         if (amount <= 0) {
             System.out.println("Invalid refund amount");
         } else {
-            System.out.println("Refund processed successfully: " + amount);
+            System.out.println("Refund transaction completed! " + amount);
         }
     }
 }
