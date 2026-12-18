@@ -1,6 +1,11 @@
 public class RefundService {
 
     public void processRefund(double amount) {
-        System.out.println("Refund successful: " + amount);
+
+        if (amount <= 0) {
+            System.out.println("Invalid refund amount");
+        } else {
+            System.out.println("Refund successful: " + amount);
+        }
     }
 }
